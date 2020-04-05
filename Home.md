@@ -8,14 +8,20 @@ Possible entries:
 Roadmap
 Code of conduct
 
-![REVGRU LOGO](https://cdn.discordapp.com/attachments/479317940450230283/583643805631119360/REVGRU_2.png|width=100)
+<img src="https://cdn.discordapp.com/attachments/479317940450230283/583643805631119360/REVGRU_2.png" width="100">
+
 ## REVGRU Standards
 Everything for the boom caramba boys
 
+<img src="https://cdn.discordapp.com/attachments/479317940450230283/566310459796619285/23D_Wing.png" width="100">
+
 ## 23rd Wind Standards
 Everything for the fly boys
+
+<img src="https://cdn.discordapp.com/attachments/479317940450230283/583645289487794216/1ISRv2.png" width="100">
 
 ## 1ISR Standards
 Everything for the hill boys
 
 ## Joint Certifications
+Certification Overview
