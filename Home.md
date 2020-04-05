@@ -11,7 +11,8 @@ Code of conduct
 <img src="https://cdn.discordapp.com/attachments/479317940450230283/583643805631119360/REVGRU_2.png" width="100">
 
 ## REVGRU Standards
-Everything for the boom caramba boys
+[[REVGRU Roles]]
+Everything else for the boom caramba boys
 
 <img src="https://cdn.discordapp.com/attachments/479317940450230283/566310459796619285/23D_Wing.png" width="100">
 
