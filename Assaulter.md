@@ -2,7 +2,7 @@
 ## General Description:
 The assaulter is the backbone of the team. An expert in close quarters combat and small unit tactics, the assaulter is a lethal addition to Tactical Response Team both in urban and rural environments .The Assaulter is also a versatile member of the team allowing them to assist and fill other positions within the team as required. 
 
-## # Duties:
+## Duties:
 The assaulter's primary focus is direct kinetic engagement with the enemy. Delivering precise and deadly fire on combatants, typically employing the Mk18, M4A1 Block II or HK416 carbine. 
 
 ## SOPs:
