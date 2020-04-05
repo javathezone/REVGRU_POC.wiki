@@ -7,4 +7,5 @@ The grenadier, as the name suggests, utilizes a grenade launcher. Equipped with 
 ## [[Autorifleman]]
 The autorifleman is a force multiplier and supporting member of the team, vital to any large scale engagement with the enemy over short to long ranges. By suppressing enemy positions with overwhelming volume of fire, autoriflemen keep those enemy forces pinned, allowing their teammates to close in and eliminate the enemy at close range.
 ## [[Breacher]]
+The REVGRU Breacher is an explosives and close quarters combat specialist. Breachers specialize in setting-up and dismantling explosive based ambushes, breaching and room clearing procedures, clearing booby-traps and minefields, and disarming improvised explosive devices. The breacher also uses specialized equipment such as explosive detection equipment, demining drones and robots.
 ## [[Medic]]
