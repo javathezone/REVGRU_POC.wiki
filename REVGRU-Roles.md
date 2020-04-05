@@ -9,3 +9,5 @@ The autorifleman is a force multiplier and supporting member of the team, vital 
 ## [[Breacher]]
 The REVGRU Breacher is an explosives and close quarters combat specialist. Breachers specialize in setting-up and dismantling explosive based ambushes, breaching and room clearing procedures, clearing booby-traps and minefields, and disarming improvised explosive devices. The breacher also uses specialized equipment such as explosive detection equipment, demining drones and robots.
 ## [[Medic]]
+The medic treats combat casualties who cannot self aid/receive buddy care. As a medic, you are the lifeline of the team. While a REVGRU medic is primarily focused on treating combat casualties, they are also just as lethal as any other member of their Tactical Response Team.
+
